@@ -1,0 +1,23 @@
+[project]
+name = "sunspot-analyzer"
+version = "0.1.0"
+description = "Download SDO/HMI continuum images, measure sunspot area over time, and analyze its frequency spectrum."
+requires-python = ">=3.11"
+dependencies = [
+    "sunpy",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "drms",
+]
+
+[project.scripts]
+sunspot-analyzer = "sunspot_analyzer.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
